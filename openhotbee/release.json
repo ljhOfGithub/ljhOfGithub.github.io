@@ -2,11 +2,12 @@
   "product": "OpenHotbee",
   "releasedAt": "2026-11-29",
   "sourceCommit": "dbd7dfe8bceede4ab23e5781eb3cdcf0750a1633",
-  "sourceContentHash": "397ace4dafbd7d1d64a13a956e99b669c57369fcef2edd419524167a12cb84b9",
+  "sourceContentHash": "035784ea25624613e147b996dd34f48a75ccc2723eb3c6ef42e38cd5175d155e",
   "sourceUncommitted": true,
   "checks": {
-    "unitIntegration": 180,
+    "unitIntegration": 182,
     "httpJourneys": 28,
+    "requiredJourneys": 14,
     "skipped": 0,
     "cancelled": 0,
     "typecheck": true,
@@ -22,9 +23,9 @@
     "rows": 78
   },
   "resources": {
-    "assets/index-idvdsgBK.js": {
+    "assets/index-CwQxpvdM.js": {
       "bytes": 609618,
-      "sha256": "253df1f9e33085302042c51fc0bfed4165b6578caede4e556e2a4e94c83098ec"
+      "sha256": "ac078444f6062625c96d2512427af3915573cbb89ebcd988ad2a380a0793b463"
     },
     "assets/index-BvfX2rbR.css": {
       "bytes": 52027,
