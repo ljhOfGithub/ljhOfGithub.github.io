@@ -1,0 +1,42 @@
+{
+  "product": "OpenHotbee",
+  "releasedAt": "2026-11-29",
+  "sourceCommit": "dbd7dfe8bceede4ab23e5781eb3cdcf0750a1633",
+  "sourceContentHash": "397ace4dafbd7d1d64a13a956e99b669c57369fcef2edd419524167a12cb84b9",
+  "sourceUncommitted": true,
+  "checks": {
+    "unitIntegration": 180,
+    "httpJourneys": 28,
+    "skipped": 0,
+    "cancelled": 0,
+    "typecheck": true,
+    "selfhostBuild": true,
+    "pagesBuild": true
+  },
+  "publicData": {
+    "kind": "snapshot",
+    "videos": 3,
+    "accounts": 2,
+    "comments": 40,
+    "tables": 16,
+    "rows": 78
+  },
+  "resources": {
+    "assets/index-idvdsgBK.js": {
+      "bytes": 609618,
+      "sha256": "253df1f9e33085302042c51fc0bfed4165b6578caede4e556e2a4e94c83098ec"
+    },
+    "assets/index-BvfX2rbR.css": {
+      "bytes": 52027,
+      "sha256": "08718681ced620476bfe973c01b568032228aeccc3cae31b44f4c3dc49cda16f"
+    },
+    "demo/fixtures.json": {
+      "bytes": 623321,
+      "sha256": "1bd5f725623778d4da14f03cc9b4b493829cc5a06fd87716c93170e9d690ebb9"
+    },
+    "demo/skills.zip": {
+      "bytes": 21089,
+      "sha256": "110fc15506c9970fef4271392b3b5b60cb18affa47a1e504868d40fe567e62a7"
+    }
+  }
+}
