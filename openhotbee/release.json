@@ -2,7 +2,7 @@
   "product": "OpenHotbee",
   "releasedAt": "2026-11-30",
   "sourceCommit": "dbd7dfe8bceede4ab23e5781eb3cdcf0750a1633",
-  "sourceContentHash": "5eafe1968491123bac7b81dc928aaae6c75d8fc8285d3761b66fc5d6aac5a14f",
+  "sourceContentHash": "4681cf3e2ef2532434e875341a721dd154fff310c2726b0455fea572f16fd4d9",
   "sourceUncommitted": true,
   "feature": "浅色Vibe视频工作台，独立云端后端与访问密码登录入口",
   "checks": {
@@ -34,24 +34,26 @@
     "verifiedCloudTurns": 0,
     "backendUrl": "https://openhotbee-api.699391.xyz",
     "backendHealthVerified": true,
-    "ownerSetupPending": true
+    "ownerSetupPending": false,
+    "modelAuthorized": false,
+    "modelSkippedByUser": true
   },
   "resources": {
-    "assets/browser-BQUM7gTy.js": {
+    "assets/browser-sI_aoUow.js": {
       "bytes": 23456,
-      "sha256": "6caeeab3b47d9bee5bc6912765a2aaf92744b17e56d516070011febbd4124378"
+      "sha256": "53eb27cc6e3a5f692b44e0ac03ad94708185a3571c3679c461c4c0d9d6dcea00"
     },
-    "assets/charts-inner-BgcTsDbi.js": {
+    "assets/charts-inner-CRY96xDF.js": {
       "bytes": 453097,
-      "sha256": "676f12317ed3dedd912ae9b02e0572330df4514992fb0a33a3a756cb692f2d57"
+      "sha256": "77055f5b9bc930e3abc4a4f49170c0ac47e097f82b9673b911497300fc68981b"
     },
-    "assets/index-DRhJMl8-.js": {
-      "bytes": 642631,
-      "sha256": "bcfee2010b0ad677007f85db2235f5748240677c7478a9eeda7a2b3579c639bd"
+    "assets/index-B6q3ZcMB.css": {
+      "bytes": 55858,
+      "sha256": "d3e99748f71c560075fd5a249a7fb35e3ffca5b8f9ec168bb9db80650cc55ebe"
     },
-    "assets/index-Dklc3lt7.css": {
-      "bytes": 55824,
-      "sha256": "65e9375976cb696442af4aae5ad1034ecedee60578890f8a35628d0266b28ec3"
+    "assets/index-DkbmsMZh.js": {
+      "bytes": 642941,
+      "sha256": "2430cc46d111a9a6490d9b3ed97b264b4f84e562134f52f53524c42b501c64cb"
     },
     "assets/transport-BjfQ6AlL.js": {
       "bytes": 83406,
@@ -67,7 +69,7 @@
     },
     "index.html": {
       "bytes": 1111,
-      "sha256": "351921e9bc31824c7404bdc2e2f36aba9f23bb5644bf8ec93e4b14f5f1b23ba7"
+      "sha256": "3365b212d4648d9a2d98e09c7a4b0c370c256c1c5e570ce2e9f04ed192200da6"
     },
     "public-data/media/avatar-1208823126.jpg": {
       "bytes": 285898,
