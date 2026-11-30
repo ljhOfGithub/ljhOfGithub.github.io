@@ -1,0 +1,329 @@
+{
+  "revision": "coffee-examples-20261130-v2",
+  "jobs": {
+    "image.cover.generate": "example-image-cover-generate",
+    "image.cover.replicate": "example-image-cover-replicate",
+    "image.ecommerce.set": "example-image-ecommerce-set",
+    "image.poster": "example-image-poster",
+    "image.generic": "example-image-generic",
+    "video.i2v": "example-video-i2v",
+    "video.storyboard": "example-video-storyboard",
+    "video.batch": "example-video-batch",
+    "social.video:BV18oRSBfEnX": "example-social-video-BV18oRSBfEnX",
+    "social.account:1870181562": "example-social-account-1870181562",
+    "social.transcript": "example-social-transcript",
+    "social.playcount": "example-social-playcount",
+    "social.comments:BV16f1VzgEfu": "job_mx1vbyvz_7ynpamk8"
+  },
+  "sources": [
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "5a3d74cb-54f9-998d-8648-483165c5a78f",
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 108,
+        "total_tokens": 144,
+        "characters": 67
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "4660f1ce-fc55-9cad-a248-b887c5726316",
+      "usage": {
+        "input_tokens": 38,
+        "output_tokens": 119,
+        "total_tokens": 157,
+        "characters": 71
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "a9677260-e752-9742-8259-0f7415641b5e",
+      "usage": {
+        "input_tokens": 37,
+        "output_tokens": 107,
+        "total_tokens": 144,
+        "characters": 69
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "095eaadd-8151-94d5-84d7-887a96993569",
+      "usage": {
+        "input_tokens": 13,
+        "output_tokens": 35,
+        "total_tokens": 48,
+        "characters": 23
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "a08129e8-fb6d-91e3-9812-e961f09e88e0",
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 27,
+        "total_tokens": 37,
+        "characters": 17
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "84eef861-1224-9791-8330-76526b815fc3",
+      "usage": {
+        "input_tokens": 15,
+        "output_tokens": 44,
+        "total_tokens": 59,
+        "characters": 27
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "38fac08d-8da4-9e97-986e-ab71ec5bc979",
+      "usage": {
+        "input_tokens": 11,
+        "output_tokens": 31,
+        "total_tokens": 42,
+        "characters": 20
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "5d15ffbe-40a8-92e6-b114-408005dafc97",
+      "usage": {
+        "input_tokens": 9,
+        "output_tokens": 28,
+        "total_tokens": 37,
+        "characters": 16
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "6be72a2d-3c28-9369-86f0-dff3e69bc5ca",
+      "usage": {
+        "input_tokens": 15,
+        "output_tokens": 37,
+        "total_tokens": 52,
+        "characters": 27
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "af261e60-d6ed-9208-9807-06598797c9e8",
+      "usage": {
+        "input_tokens": 13,
+        "output_tokens": 33,
+        "total_tokens": 46,
+        "characters": 23
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "15ca3c99-a6c4-98cb-8d6d-75b71054c2bc",
+      "usage": {
+        "input_tokens": 9,
+        "output_tokens": 27,
+        "total_tokens": 36,
+        "characters": 16
+      },
+      "actualCost": null
+    },
+    {
+      "type": "tts",
+      "model": "qwen-audio-3.1-tts-flash",
+      "requestId": "48058181-628b-9360-8c3d-95a13dae5002",
+      "usage": {
+        "input_tokens": 16,
+        "output_tokens": 51,
+        "total_tokens": 67,
+        "characters": 29
+      },
+      "actualCost": null
+    },
+    {
+      "type": "social",
+      "url": "https://www.bilibili.com/video/BV18oRSBfEnX",
+      "collectedAt": "2026-11-30T07:30:42.717Z",
+      "commentsError": "ApiError: B 站接口限流，请稍后再试"
+    },
+    {
+      "file": "coffee-main.png",
+      "model": "qwen-image-3.0",
+      "requestId": "7637161e-980f-9509-b4d1-51b126342128",
+      "usage": {
+        "output_height": 1024,
+        "output_width": 1024,
+        "input_image_count": 1,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "coffee-scene.png",
+      "model": "qwen-image-3.0",
+      "requestId": "163a7839-dc5c-9e50-ae11-83d7842a239f",
+      "usage": {
+        "output_height": 1366,
+        "output_width": 768,
+        "input_image_count": 1,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "coffee-detail.png",
+      "model": "qwen-image-3.0",
+      "requestId": "1a34d907-e0e2-914a-8ebc-e1d9153a2e7e",
+      "usage": {
+        "output_height": 1024,
+        "output_width": 1024,
+        "input_image_count": 1,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "xhs-cover.png",
+      "model": "qwen-image-3.0",
+      "requestId": "284cf2be-6f1b-9e74-8557-1b38d902976c",
+      "usage": {
+        "output_height": 1024,
+        "output_width": 768,
+        "input_image_count": 1,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "cover-replicate.png",
+      "model": "qwen-image-3.0",
+      "requestId": "5c91674e-0b2a-9adf-82c7-b556c3c8c5a9",
+      "usage": {
+        "output_height": 1024,
+        "output_width": 768,
+        "input_image_count": 1,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "coffee-poster.png",
+      "model": "qwen-image-3.0",
+      "requestId": "0e4fede2-00df-90b0-9f3c-39366d1478b6",
+      "usage": {
+        "output_height": 1024,
+        "output_width": 768,
+        "input_image_count": 1,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "creative-coffee.png",
+      "model": "qwen-image-3.0",
+      "requestId": "aa7c50ac-5be1-98da-b322-d5f6feacd889",
+      "usage": {
+        "output_height": 1024,
+        "output_width": 1024,
+        "input_image_count": 0,
+        "input_image_type": "qima_input_1k",
+        "output_image_count": 1,
+        "output_image_type": "qima_output_1k"
+      },
+      "actualCost": null
+    },
+    {
+      "file": "coffee-scene.mp4",
+      "model": "wan2.7-i2v-2026-04-25",
+      "taskId": "651cf5a2-40d8-431b-92dc-c681493d7866",
+      "usage": {
+        "video_count": 1,
+        "duration": 5,
+        "SR": 720,
+        "output_video_duration": 5,
+        "input_video_duration": 0
+      },
+      "actualCost": null
+    },
+    {
+      "file": "coffee-main.mp4",
+      "model": "wan2.7-i2v-2026-04-25",
+      "taskId": "ee6bd381-3f56-47d3-a721-cca5a9e356b8",
+      "usage": {
+        "video_count": 1,
+        "duration": 5,
+        "SR": 720,
+        "output_video_duration": 5,
+        "input_video_duration": 0
+      },
+      "actualCost": null
+    },
+    {
+      "file": "coffee-detail.mp4",
+      "model": "wan2.7-i2v-2026-04-25",
+      "taskId": "bf58adae-46cd-4b7f-8770-b426686a8234",
+      "usage": {
+        "video_count": 1,
+        "duration": 5,
+        "SR": 720,
+        "output_video_duration": 5,
+        "input_video_duration": 0
+      },
+      "actualCost": null
+    },
+    {
+      "type": "asr",
+      "model": "qwen3-asr-flash",
+      "requestId": "chatcmpl-ccf1aad2-2c1a-9e10-a562-4367ccd1f013",
+      "usage": {
+        "completion_tokens": 29,
+        "completion_tokens_details": {
+          "text_tokens": 29
+        },
+        "prompt_tokens": 231,
+        "prompt_tokens_details": {
+          "audio_tokens": 228,
+          "text_tokens": 3
+        },
+        "seconds": 9,
+        "total_tokens": 260
+      }
+    }
+  ],
+  "billing": {
+    "actualCost": null,
+    "note": "已授权调用付费 API；响应提供用量，实际金额以服务商账单为准。"
+  }
+}
