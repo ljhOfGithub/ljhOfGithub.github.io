@@ -1,0 +1,26 @@
+[
+  {
+    "key": "coffee",
+    "projectId": "265f4831-b4a1-4d7e-a113-c0c410599832",
+    "name": "演示一 · 咖啡商品图到短片",
+    "status": "done",
+    "videoUrl": "/api/output/265f4831-b4a1-4d7e-a113-c0c410599832/final_1796025088370.mp4",
+    "posterUrl": "/api/files/265f4831-b4a1-4d7e-a113-c0c410599832/1796023949409-axd95h.png"
+  },
+  {
+    "key": "juicer",
+    "projectId": "0ca32e17-0adb-4103-91b1-13b7194e7978",
+    "name": "演示二 · 榨汁机三句文案成片",
+    "status": "done",
+    "videoUrl": "/api/output/0ca32e17-0adb-4103-91b1-13b7194e7978/final_1796025088615.mp4",
+    "posterUrl": "/api/files/0ca32e17-0adb-4103-91b1-13b7194e7978/1796024118083-r78vvq.png"
+  },
+  {
+    "key": "tissue",
+    "projectId": "6e79fa80-9481-41d2-8f9e-bf13007f03f9",
+    "name": "演示三 · 抽纸日常场景",
+    "status": "done",
+    "videoUrl": "/api/output/6e79fa80-9481-41d2-8f9e-bf13007f03f9/final_1796025087413.mp4",
+    "posterUrl": "/api/files/6e79fa80-9481-41d2-8f9e-bf13007f03f9/1796024131102-el42k1.png"
+  }
+]
