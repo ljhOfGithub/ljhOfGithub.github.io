@@ -2,11 +2,11 @@
   "product": "OpenHotbee",
   "releasedAt": "2026-11-30",
   "sourceCommit": "dbd7dfe8bceede4ab23e5781eb3cdcf0750a1633",
-  "sourceContentHash": "76f3dad9a05bf9e5351c426575049600a2d8765ac73978aee574e5e1d6ae0594",
+  "sourceContentHash": "5eafe1968491123bac7b81dc928aaae6c75d8fc8285d3761b66fc5d6aac5a14f",
   "sourceUncommitted": true,
-  "feature": "自然语言驱动的Vibe视频创作工作台，通用智能体、素材上下文与连续作品版本",
+  "feature": "浅色Vibe视频工作台，独立云端后端与访问密码登录入口",
   "checks": {
-    "unitIntegration": 199,
+    "unitIntegration": 209,
     "httpJourneys": 28,
     "requiredJourneys": 14,
     "skipped": 0,
@@ -30,24 +30,28 @@
       "gateway"
     ],
     "modelBound": false,
-    "verifiedRealTurns": 3
+    "verifiedLocalTurns": 3,
+    "verifiedCloudTurns": 0,
+    "backendUrl": "https://openhotbee-api.699391.xyz",
+    "backendHealthVerified": true,
+    "ownerSetupPending": true
   },
   "resources": {
-    "assets/browser-BWnHQuFA.js": {
+    "assets/browser-BQUM7gTy.js": {
       "bytes": 23456,
-      "sha256": "64d3bc69885127964cef558d15bb3ac905eadd84bce3e03d62185ba379dd4110"
+      "sha256": "6caeeab3b47d9bee5bc6912765a2aaf92744b17e56d516070011febbd4124378"
     },
-    "assets/charts-inner-BoMBhLdN.js": {
+    "assets/charts-inner-BgcTsDbi.js": {
       "bytes": 453097,
-      "sha256": "92baaa05c1a3f81279e6451444399db5b93294c1b65e37417af10ccd872d8c0c"
+      "sha256": "676f12317ed3dedd912ae9b02e0572330df4514992fb0a33a3a756cb692f2d57"
     },
-    "assets/index-9dTmVCSA.css": {
-      "bytes": 59816,
-      "sha256": "f64dc7bcb2c302e5494edc66dd1d32ac02b5fae118295d194d86589e635ad5d5"
+    "assets/index-DRhJMl8-.js": {
+      "bytes": 642631,
+      "sha256": "bcfee2010b0ad677007f85db2235f5748240677c7478a9eeda7a2b3579c639bd"
     },
-    "assets/index-D9ZcJA57.js": {
-      "bytes": 636728,
-      "sha256": "d8fec7fe7fa6924628f5ca5b8d110ed4a80da31435444bbc813ae6bdd74ac1d2"
+    "assets/index-Dklc3lt7.css": {
+      "bytes": 55824,
+      "sha256": "65e9375976cb696442af4aae5ad1034ecedee60578890f8a35628d0266b28ec3"
     },
     "assets/transport-BjfQ6AlL.js": {
       "bytes": 83406,
@@ -63,7 +67,7 @@
     },
     "index.html": {
       "bytes": 1111,
-      "sha256": "3c43eafa42f58331f1ab3708be6055cb20669f25d33aae62f282786fc2e3be52"
+      "sha256": "351921e9bc31824c7404bdc2e2f36aba9f23bb5644bf8ec93e4b14f5f1b23ba7"
     },
     "public-data/media/avatar-1208823126.jpg": {
       "bytes": 285898,
