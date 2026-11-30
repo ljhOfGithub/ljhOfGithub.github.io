@@ -1,5 +1,5 @@
 {
-  "revision": "coffee-examples-20261130-v2",
+  "revision": "polished-examples-20261130-v3",
   "jobs": {
     "image.cover.generate": "example-image-cover-generate",
     "image.cover.replicate": "example-image-cover-replicate",
@@ -325,5 +325,243 @@
   "billing": {
     "actualCost": null,
     "note": "已授权调用付费 API；响应提供用量，实际金额以服务商账单为准。"
+  },
+  "polished": {
+    "projects": [
+      {
+        "key": "coffee",
+        "name": "咖啡 · 清晨这一杯",
+        "video": "polish-v2/coffee.mp4",
+        "shots": [
+          "coffee-pour",
+          "coffee-swirl",
+          "coffee-morning",
+          "coffee-hero-v2"
+        ]
+      },
+      {
+        "key": "juicer",
+        "name": "榨汁机 · 晨间配方",
+        "video": "polish-v2/juicer.mp4",
+        "shots": [
+          "juicer-fruit-v2",
+          "juicer-blend-v2",
+          "juicer-pour-v3",
+          "juicer-hero-v2"
+        ]
+      },
+      {
+        "key": "tissue",
+        "name": "抽纸 · 从容的日常",
+        "video": "polish-v2/tissue.mp4",
+        "shots": [
+          "tissue-pull",
+          "tissue-clean",
+          "tissue-place-v2",
+          "tissue-hero"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "coffee-pour",
+        "taskId": "26b2cd93-5a0e-4572-8657-af96d55aa0b9",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "coffee-swirl",
+        "taskId": "0878afdd-95d3-44c5-9012-058db0fda42d",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "coffee-morning",
+        "taskId": "6cfc19b9-457d-458c-8432-edbcc0cdaeb6",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "coffee-hero",
+        "taskId": "a42003c8-24e1-4a8a-84c5-0537c0ebace1",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "coffee-hero-v2",
+        "taskId": "5298a35d-5ad1-43a9-8d73-4f6d68b14ea7",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "juicer-fruit-v2",
+        "taskId": "5cb308d0-fbc7-44b3-a694-5544925b8819",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "juicer-blend",
+        "taskId": "195d4793-41ce-4890-ada5-dbf632cb617a",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "juicer-pour-v3",
+        "taskId": "290f888e-caa0-4a58-a588-8552377e91a8",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "juicer-hero-v2",
+        "taskId": "01b2e8a3-7f1e-4317-82a4-f80c5e5c91c3",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "tissue-pull",
+        "taskId": "6bf54ac7-da35-4510-9b97-e18f6941bb86",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "tissue-clean",
+        "taskId": "c3ecf6ed-1169-438b-b922-1a20b34c83e7",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "tissue-place-v2",
+        "taskId": "1b4112ad-a372-4e82-a258-0206b2afc22e",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "tissue-hero",
+        "taskId": "69f9a36c-2c94-43ce-8897-d23b2b4fbe88",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      },
+      {
+        "id": "juicer-blend-v2",
+        "taskId": "5c162fa1-6da9-4445-a270-5c495881b6e6",
+        "status": "SUCCEEDED",
+        "usage": {
+          "video_count": 1,
+          "duration": 4,
+          "SR": 1080,
+          "output_video_duration": 4,
+          "input_video_duration": 0
+        },
+        "actualCost": null
+      }
+    ],
+    "asr": {
+      "model": "qwen3-asr-flash",
+      "requestId": "chatcmpl-e3f9fe28-443b-94fa-81c1-6930caf20ee7",
+      "usage": {
+        "completion_tokens": 36,
+        "completion_tokens_details": {
+          "text_tokens": 36
+        },
+        "prompt_tokens": 408,
+        "prompt_tokens_details": {
+          "audio_tokens": 405,
+          "text_tokens": 3
+        },
+        "seconds": 16,
+        "total_tokens": 444
+      }
+    }
   }
 }
