@@ -1,0 +1,22 @@
+{
+  "feature": "特效库编辑视频",
+  "releasedAt": "2026-12-01T18:39:37.274784+00:00",
+  "sourceRepository": "https://github.com/ljhOfGithub/openhotbee",
+  "sourceCommit": "d73f72de6322c2b22b3697aa6f680d09163da50a",
+  "siteBase": "b958b324489163940648c18b0e090862e0f5e684",
+  "baselineEquivalentIgnoringResourceHashes": true,
+  "layout": "左侧Agent对话和@引用，右侧特效库与属性并列",
+  "engine": "OpenFilm 0.5.2",
+  "templates": 20,
+  "effects": 6,
+  "checks": {
+    "editorIntegrationTests": 7,
+    "routeTest": 1,
+    "typecheck": true,
+    "localExportSeconds": 8,
+    "cloudExportSeconds": 8,
+    "cloudAgentRealCall": true,
+    "screenshotsOCR": true
+  },
+  "preserved": "原有智能体、新手示例、复刻工作台与静态资料保持原版本"
+}
